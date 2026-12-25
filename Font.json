@@ -1,0 +1,29 @@
+{
+  "spec": 1,
+  "name": "Special Elite",
+  "description": "Special Elite typewriter font by Brian J. Bonislawsky (OFL-1.1)",
+  "authors": [
+    {
+      "name": "Brian J. Bonislawsky"
+    }
+  ],
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-NormalItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-MediumItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-BoldItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-NormalItalic": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf",
+    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/grumpyayeee/specialelite/main/SpecialElite-Regular.ttf"
+  }
+}
